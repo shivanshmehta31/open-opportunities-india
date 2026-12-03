@@ -151,7 +151,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding
         <select id="src" aria-label="Source"></select>
       </div>
     </div>
-    <div class="count"><span><span id="count"></span> <span class="activef" id="activef"></span></span><span><button class="linkbtn" id="share">Copy link to this search</button> · <button class="linkbtn" data-reset>Reset</button></span></div>
+    <div class="count"><span><span id="count"></span> <span class="activef" id="activef"></span> <button class="linkbtn hide" id="allLv" data-k="level" data-v="all">Show all experience levels</button></span><span><button class="linkbtn" id="share">Copy link to this search</button> · <button class="linkbtn" data-reset>Reset</button></span></div>
     <ul class="list" id="list"></ul>
     <button class="btn line loadmore hide" id="loadmore">Show more</button>
   </section>
@@ -395,6 +395,7 @@ function render() {
   $('#activef').innerHTML = (st.company ? `<button data-clear="company">${esc(st.company)} ×</button>` : '') + (st.fresh ? `<button data-clear="fresh">New today ×</button>` : '');
   const rows = filtered();
   $('#count').textContent = `${fmt(rows.length)} of ${fmt(JOBS.length)} roles`;
+  $('#allLv').classList.toggle('hide', st.level === 'all' || rows.length > 300);
   $('#list').innerHTML = rows.length ? rows.slice(0, shown).map(card).join('')
     : `<li class="empty">No roles match these filters.<br><button class="linkbtn" data-reset>Clear filters</button></li>`;
   $('#loadmore').classList.toggle('hide', rows.length <= shown);

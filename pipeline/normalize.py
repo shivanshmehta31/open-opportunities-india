@@ -56,25 +56,36 @@ _STRONG_SENIOR_RE = re.compile(
     r"\b(senior|sr\.?|staff|principal|lead|head|director|vp|vice president|chief|"
     r"architect|manager ii|iii|iv|v)\b", re.I)
 _SENIOR_RE = re.compile(r"\b(manager|ii|2|3|expert|specialist)\b", re.I)
-_LOW_EXP_RE = re.compile(r"\b0\s*(-|–|to)\s*[12]\s*\+?\s*(years|yrs|year)\b", re.I)
+_SDE_LEVEL_RE = re.compile(r"\b(sde|mts|swe|l)\s?-?\s?([2-6]|ii|iii|iv)\b", re.I)
+# "3+ years of experience", "experience of 2-4 yrs", "(Experience : 6-9 yrs)"
+_YEARS = r"(\d{1,2})\s*(?:\+|plus)?\s*(?:(?:-|–|to)\s*\d{1,2}\s*\+?\s*)?(?:years|yrs|year)\b"
+_EXP_AFTER_RE = re.compile(_YEARS + r"[^.\n]{0,40}?experience", re.I)
+_EXP_BEFORE_RE = re.compile(r"experience[^.\n]{0,30}?" + _YEARS, re.I)
+
+
+def min_years(text):
+    """Smallest 'N years of experience' requirement mentioned, or None."""
+    nums = [int(m.group(1)) for rx in (_EXP_AFTER_RE, _EXP_BEFORE_RE) for m in rx.finditer(text or "")]
+    nums = [n for n in nums if n <= 25]
+    return min(nums) if nums else None
 
 
 def classify_level(title, text="", hint=""):
     """hint: the source's own experience label, if it has one (e.g. 'Entry Level')."""
-    t = title or ""
-    if _INTERN_RE.search(t) or "intern" in (hint or "").lower():
-        return "Internship"
+    t = (title or "").replace("_", " ")
     h = (hint or "").lower()
-    if any(w in h for w in ("entry", "graduate", "fresher", "junior")) and not _STRONG_SENIOR_RE.search(t):
-        return "Entry level"
-    if any(w in h for w in ("senior", "mid", "director", "executive", "experienced")):
+    if _INTERN_RE.search(t) or "intern" in h:
+        return "Internship"
+    strong = _STRONG_SENIOR_RE.search(t) or _SDE_LEVEL_RE.search(t)
+    if strong:
         return "Experienced"
-    strong = _STRONG_SENIOR_RE.search(t)
-    if _ENTRY_RE.search(t) and not strong:
+    yrs = min_years(f"{t}. {text or ''}")
+    if yrs is not None:
+        return "Entry level" if yrs <= 1 else "Experienced" if yrs >= 3 else (
+            "Entry level" if _ENTRY_RE.search(t) else "Not specified")
+    if any(w in h for w in ("entry", "graduate", "fresher", "junior")) or _ENTRY_RE.search(t):
         return "Entry level"
-    if not strong and _LOW_EXP_RE.search(text or ""):
-        return "Entry level"
-    if strong or _SENIOR_RE.search(t):
+    if any(w in h for w in ("senior", "mid", "director", "executive", "experienced")) or _SENIOR_RE.search(t):
         return "Experienced"
     return "Not specified"
 

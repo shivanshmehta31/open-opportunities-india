@@ -11,10 +11,6 @@
         "name": "Databricks"
       },
       {
-        "slug": "postman",
-        "name": "Postman"
-      },
-      {
         "slug": "mongodb",
         "name": "MongoDB"
       },
@@ -36,16 +32,8 @@
         "name": "Rubrik"
       },
       {
-        "slug": "browserstack",
-        "name": "BrowserStack"
-      },
-      {
         "slug": "druva",
         "name": "Druva"
-      },
-      {
-        "slug": "confluent",
-        "name": "Confluent"
       },
       {
         "slug": "elastic",
@@ -68,16 +56,8 @@
         "name": "InMobi"
       },
       {
-        "slug": "sprinklr",
-        "name": "Sprinklr"
-      },
-      {
         "slug": "samsara",
         "name": "Samsara"
-      },
-      {
-        "slug": "cohesity",
-        "name": "Cohesity"
       },
       {
         "slug": "netskope",
@@ -92,10 +72,6 @@
         "name": "New Relic"
       },
       {
-        "slug": "thoughtspot",
-        "name": "ThoughtSpot"
-      },
-      {
         "slug": "zuora",
         "name": "Zuora"
       },
@@ -108,22 +84,6 @@
         "name": "Coinbase"
       },
       {
-        "slug": "mindtickle",
-        "name": "Mindtickle"
-      },
-      {
-        "slug": "chargebee",
-        "name": "Chargebee"
-      },
-      {
-        "slug": "whatfix",
-        "name": "Whatfix"
-      },
-      {
-        "slug": "harness",
-        "name": "Harness"
-      },
-      {
         "slug": "highradius",
         "name": "HighRadius"
       },
@@ -132,28 +92,8 @@
         "name": "Agoda"
       },
       {
-        "slug": "gojek",
-        "name": "Gojek"
-      },
-      {
-        "slug": "unacademy",
-        "name": "Unacademy"
-      },
-      {
-        "slug": "cleartax",
-        "name": "ClearTax"
-      },
-      {
         "slug": "observeai",
         "name": "Observe.AI"
-      },
-      {
-        "slug": "acceldata",
-        "name": "Acceldata"
-      },
-      {
-        "slug": "mediaocean",
-        "name": "Mediaocean"
       },
       {
         "slug": "toast",
@@ -186,18 +126,9 @@
         "remote_ok": true
       },
       {
-        "slug": "automatticcareers",
-        "name": "Automattic",
-        "remote_ok": true
-      },
-      {
         "slug": "canonical",
         "name": "Canonical",
         "remote_ok": true
-      },
-      {
-        "slug": "sentry",
-        "name": "Sentry"
       },
       {
         "slug": "mozilla",
@@ -228,10 +159,6 @@
         "name": "Brex"
       },
       {
-        "slug": "plaid",
-        "name": "Plaid"
-      },
-      {
         "slug": "chime",
         "name": "Chime"
       },
@@ -258,26 +185,6 @@
         "name": "CRED"
       },
       {
-        "slug": "atlan",
-        "name": "Atlan"
-      },
-      {
-        "slug": "upstox",
-        "name": "Upstox"
-      },
-      {
-        "slug": "plivo",
-        "name": "Plivo"
-      },
-      {
-        "slug": "dreamsports",
-        "name": "Dream Sports"
-      },
-      {
-        "slug": "jupiter",
-        "name": "Jupiter"
-      },
-      {
         "slug": "zeta",
         "name": "Zeta"
       },
@@ -286,48 +193,12 @@
         "name": "Paytm"
       },
       {
-        "slug": "sharechat",
-        "name": "ShareChat"
-      },
-      {
-        "slug": "mpl",
-        "name": "MPL"
-      },
-      {
-        "slug": "games24x7",
-        "name": "Games24x7"
-      },
-      {
-        "slug": "khatabook",
-        "name": "Khatabook"
-      },
-      {
-        "slug": "acko",
-        "name": "ACKO"
-      },
-      {
         "slug": "pocketfm",
         "name": "Pocket FM"
       },
       {
-        "slug": "jar-app",
-        "name": "Jar"
-      },
-      {
         "slug": "fampay",
         "name": "FamPay"
-      },
-      {
-        "slug": "nykaa",
-        "name": "Nykaa"
-      },
-      {
-        "slug": "kreditbee",
-        "name": "KreditBee"
-      },
-      {
-        "slug": "swiggy",
-        "name": "Swiggy"
       },
       {
         "slug": "spotify",
@@ -336,50 +207,6 @@
       {
         "slug": "palantir",
         "name": "Palantir"
-      },
-      {
-        "slug": "mistral",
-        "name": "Mistral AI"
-      },
-      {
-        "slug": "smallcase",
-        "name": "smallcase"
-      },
-      {
-        "slug": "leadsquared",
-        "name": "LeadSquared"
-      },
-      {
-        "slug": "rapido",
-        "name": "Rapido"
-      },
-      {
-        "slug": "licious",
-        "name": "Licious"
-      },
-      {
-        "slug": "urbancompany",
-        "name": "Urban Company"
-      },
-      {
-        "slug": "ola",
-        "name": "Ola"
-      },
-      {
-        "slug": "vedantu",
-        "name": "Vedantu"
-      },
-      {
-        "slug": "cars24",
-        "name": "CARS24"
-      },
-      {
-        "slug": "spinny",
-        "name": "Spinny"
-      },
-      {
-        "slug": "dunzo",
-        "name": "Dunzo"
       }
     ],
     "ashby": [
@@ -407,16 +234,8 @@
         "name": "Sarvam AI"
       },
       {
-        "slug": "zepto",
-        "name": "Zepto"
-      },
-      {
         "slug": "notion",
         "name": "Notion"
-      },
-      {
-        "slug": "rippling",
-        "name": "Rippling"
       },
       {
         "slug": "perplexity",
@@ -444,24 +263,12 @@
         "name": "Ramp"
       },
       {
-        "slug": "cursor",
-        "name": "Cursor"
-      },
-      {
         "slug": "cohere",
         "name": "Cohere"
       },
       {
         "slug": "lovable",
         "name": "Lovable"
-      },
-      {
-        "slug": "groq",
-        "name": "Groq"
-      },
-      {
-        "slug": "krutrim",
-        "name": "Krutrim"
       },
       {
         "slug": "composio",
@@ -547,11 +354,6 @@
       {
         "slug": "toptal",
         "name": "Toptal",
-        "remote_ok": true
-      },
-      {
-        "slug": "remote-com",
-        "name": "Remote.com",
         "remote_ok": true
       }
     ],
