@@ -1,0 +1,44 @@
+{
+ "ats": {
+  "greenhouse": [
+   {
+    "slug": "acme",
+    "name": "Acme Analytics"
+   },
+   {
+    "slug": "brokenco",
+    "name": "Broken Co"
+   }
+  ],
+  "lever": [
+   {
+    "slug": "brightpay",
+    "name": "BrightPay"
+   }
+  ],
+  "ashby": [
+   {
+    "slug": "nimbus",
+    "name": "Nimbus AI"
+   }
+  ],
+  "smartrecruiters": [
+   {
+    "slug": "orbit",
+    "name": "Orbit Systems"
+   }
+  ]
+ },
+ "feeds": {
+  "remotive": {
+   "enabled": true
+  },
+  "adzuna": {
+   "enabled": true,
+   "queries": [
+    "intern"
+   ],
+   "pages_per_query": 1
+  }
+ }
+}

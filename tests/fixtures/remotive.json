@@ -1,0 +1,37 @@
+{
+ "jobs": [
+  {
+   "id": 1,
+   "url": "https://example.com/remotive/1",
+   "title": "Junior Python Developer",
+   "company_name": "Lumen Labs",
+   "job_type": "full_time",
+   "publication_date": "2026-11-30T12:00:00",
+   "candidate_required_location": "Worldwide",
+   "salary": "",
+   "description": "<p>Django and Python.</p>"
+  },
+  {
+   "id": 2,
+   "url": "https://example.com/remotive/2",
+   "title": "UX Designer",
+   "company_name": "Fernway",
+   "job_type": "contract",
+   "publication_date": "2026-11-29T12:00:00",
+   "candidate_required_location": "Europe",
+   "salary": "",
+   "description": "<p>Figma.</p>"
+  },
+  {
+   "id": 3,
+   "url": "https://example.com/remotive/3",
+   "title": "Data Annotation Intern",
+   "company_name": "Lumen Labs",
+   "job_type": "internship",
+   "publication_date": "2026-12-01T12:00:00",
+   "candidate_required_location": "APAC",
+   "salary": "$500/month",
+   "description": "<p>Label data for computer vision models.</p>"
+  }
+ ]
+}

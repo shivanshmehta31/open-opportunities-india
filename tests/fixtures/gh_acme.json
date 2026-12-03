@@ -1,0 +1,100 @@
+{
+ "jobs": [
+  {
+   "id": 1000,
+   "title": "Software Engineering Intern (Summer 2027)",
+   "absolute_url": "https://example.com/acme/jobs/1000",
+   "location": {
+    "name": "Bengaluru, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-25T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Work with Python, React and AWS on our analytics platform. Open to 2027 graduates.&lt;/p&gt;"
+  },
+  {
+   "id": 1001,
+   "title": "Data Scientist I",
+   "absolute_url": "https://example.com/acme/jobs/1001",
+   "location": {
+    "name": "Gurugram, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-26T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;0-2 years of experience with Python, SQL and PyTorch.&lt;/p&gt;"
+  },
+  {
+   "id": 1002,
+   "title": "Senior Backend Engineer",
+   "absolute_url": "https://example.com/acme/jobs/1002",
+   "location": {
+    "name": "Bengaluru, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-27T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Go and Kubernetes at scale. 6+ years.&lt;/p&gt;"
+  },
+  {
+   "id": 1003,
+   "title": "Product Design Intern",
+   "absolute_url": "https://example.com/acme/jobs/1003",
+   "location": {
+    "name": "Remote - India"
+   },
+   "offices": [],
+   "first_published": "2026-11-28T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Figma prototyping for mobile apps.&lt;/p&gt;"
+  },
+  {
+   "id": 1004,
+   "title": "Software Engineer, Payments",
+   "absolute_url": "https://example.com/acme/jobs/1004",
+   "location": {
+    "name": "San Francisco, CA"
+   },
+   "offices": [],
+   "first_published": "2026-11-29T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Java, Spring.&lt;/p&gt;"
+  },
+  {
+   "id": 1005,
+   "title": "Associate Product Manager",
+   "absolute_url": "https://example.com/acme/jobs/1005",
+   "location": {
+    "name": "Mumbai, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-30T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Campus hire programme for 2026 batch graduates.&lt;/p&gt;"
+  },
+  {
+   "id": 1006,
+   "title": "Machine Learning Engineer - New Grad",
+   "absolute_url": "https://example.com/acme/jobs/1006",
+   "location": {
+    "name": "Hyderabad, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-25T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;LLMs, PyTorch, Python, Docker.&lt;/p&gt;"
+  },
+  {
+   "id": 1007,
+   "title": "Customer Success Associate",
+   "absolute_url": "https://example.com/acme/jobs/1007",
+   "location": {
+    "name": "Pune, India"
+   },
+   "offices": [],
+   "first_published": "2026-11-26T10:00:00Z",
+   "updated_at": "2026-12-01T10:00:00Z",
+   "content": "&lt;p&gt;Excel and great communication.&lt;/p&gt;"
+  }
+ ]
+}

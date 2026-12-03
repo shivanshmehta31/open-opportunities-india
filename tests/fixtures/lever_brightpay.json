@@ -1,0 +1,62 @@
+[
+ {
+  "id": "lv0",
+  "text": "Backend Developer Intern",
+  "hostedUrl": "https://example.com/brightpay/0",
+  "categories": {
+   "location": "Noida",
+   "commitment": "Internship"
+  },
+  "createdAt": 1764500000000,
+  "workplaceType": "onsite",
+  "descriptionPlain": "Node.js, TypeScript, SQL."
+ },
+ {
+  "id": "lv1",
+  "text": "Frontend Engineer II",
+  "hostedUrl": "https://example.com/brightpay/1",
+  "categories": {
+   "location": "Bangalore",
+   "commitment": "Full-time"
+  },
+  "createdAt": 1764586400000,
+  "workplaceType": "onsite",
+  "descriptionPlain": "React."
+ },
+ {
+  "id": "lv2",
+  "text": "Business Analyst - Fresher",
+  "hostedUrl": "https://example.com/brightpay/2",
+  "categories": {
+   "location": "Delhi NCR",
+   "commitment": "Full-time"
+  },
+  "createdAt": 1764672800000,
+  "workplaceType": "onsite",
+  "descriptionPlain": "0-1 years. Excel, Power BI, SQL."
+ },
+ {
+  "id": "lv3",
+  "text": "Android Developer",
+  "hostedUrl": "https://example.com/brightpay/3",
+  "categories": {
+   "location": "Indianapolis, IN",
+   "commitment": "Full-time"
+  },
+  "createdAt": 1764759200000,
+  "workplaceType": "onsite",
+  "descriptionPlain": "Kotlin."
+ },
+ {
+  "id": "lv4",
+  "text": "Marketing Intern",
+  "hostedUrl": "https://example.com/brightpay/4",
+  "categories": {
+   "location": "Mumbai",
+   "commitment": "Intern"
+  },
+  "createdAt": 1764845600000,
+  "workplaceType": "onsite",
+  "descriptionPlain": "Content and growth."
+ }
+]

@@ -1,0 +1,52 @@
+{
+ "results": [
+  {
+   "id": "a1",
+   "title": "Graduate Trainee - Operations",
+   "company": {
+    "display_name": "Kaveri Logistics"
+   },
+   "location": {
+    "display_name": "Ahmedabad, Gujarat"
+   },
+   "redirect_url": "https://example.com/adzuna/a1",
+   "created": "2026-11-27T05:00:00Z",
+   "contract_time": "full_time",
+   "salary_min": 360000,
+   "salary_max": 420000,
+   "salary_is_predicted": "0",
+   "description": "Freshers welcome. Excel."
+  },
+  {
+   "id": "a2",
+   "title": "Web Development Intern",
+   "company": {
+    "display_name": "Pixelcraft Studio"
+   },
+   "location": {
+    "display_name": "Jaipur, Rajasthan"
+   },
+   "redirect_url": "https://example.com/adzuna/a2",
+   "created": "2026-12-01T05:00:00Z",
+   "contract_time": "part_time",
+   "salary_min": 120000,
+   "salary_max": 120000,
+   "salary_is_predicted": "1",
+   "description": "JavaScript, React."
+  },
+  {
+   "id": "a3",
+   "title": "Customer Success Associate",
+   "company": {
+    "display_name": "Acme Analytics"
+   },
+   "location": {
+    "display_name": "Pune, Maharashtra"
+   },
+   "redirect_url": "https://example.com/adzuna/a3",
+   "created": "2026-11-26T05:00:00Z",
+   "contract_time": "full_time",
+   "description": "Duplicate of an ATS listing."
+  }
+ ]
+}

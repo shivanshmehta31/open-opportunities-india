@@ -1,0 +1,63 @@
+name: Update listings
+
+on:
+  schedule:
+    - cron: "15 0,6,12,18 * * *"   # every 6 hours (UTC) — 05:45, 11:45, 17:45, 23:45 IST
+  workflow_dispatch: {}             # "Run workflow" button for manual refreshes
+  push:
+    branches: [main]
+    paths: ["config/**", "data/**", "site/**", "pipeline/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-listings
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Get last run's data (keeps "first seen" dates and covers failed feeds)
+        run: |
+          git fetch --depth=1 origin gh-pages || true
+          git show origin/gh-pages:data/jobs.json > /tmp/prev.json 2>/dev/null || echo "[]" > /tmp/prev.json
+
+      - name: Tests
+        run: python -m unittest discover -s tests
+
+      - name: Fetch and build
+        env:
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+        run: python -m pipeline.build --prev /tmp/prev.json --site-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+
+      - name: Publish to GitHub Pages (gh-pages branch, no history kept)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          force_orphan: true
+          commit_message: "Update listings"
+
+      - name: Send Telegram / Discord digest (morning run only)
+        if: github.event_name == 'schedule'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SITE_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+        run: |
+          # The 00:15 UTC run (05:45 IST) sends the daily digest; later runs stay quiet.
+          if [ "$(date -u +%H)" -lt 4 ]; then python -m pipeline.notify; else echo "Not the morning run."; fi

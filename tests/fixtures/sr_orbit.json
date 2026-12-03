@@ -1,0 +1,84 @@
+{
+ "content": [
+  {
+   "id": "sr0",
+   "name": "Graduate Engineer Trainee",
+   "releasedDate": "2026-11-20T09:00:00.000Z",
+   "location": {
+    "city": "Chennai",
+    "region": "",
+    "country": "in",
+    "remote": false
+   },
+   "typeOfEmployment": {
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "label": "Entry Level"
+   },
+   "company": {
+    "name": "Orbit Systems"
+   }
+  },
+  {
+   "id": "sr1",
+   "name": "Embedded Software Engineer",
+   "releasedDate": "2026-11-21T09:00:00.000Z",
+   "location": {
+    "city": "Coimbatore",
+    "region": "",
+    "country": "in",
+    "remote": false
+   },
+   "typeOfEmployment": {
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "label": "Mid-Senior Level"
+   },
+   "company": {
+    "name": "Orbit Systems"
+   }
+  },
+  {
+   "id": "sr2",
+   "name": "Finance Intern",
+   "releasedDate": "2026-11-22T09:00:00.000Z",
+   "location": {
+    "city": "Bengaluru",
+    "region": "",
+    "country": "in",
+    "remote": false
+   },
+   "typeOfEmployment": {
+    "label": "Internship"
+   },
+   "experienceLevel": {
+    "label": "Internship"
+   },
+   "company": {
+    "name": "Orbit Systems"
+   }
+  },
+  {
+   "id": "sr3",
+   "name": "Cloud Support Associate",
+   "releasedDate": "2026-11-23T09:00:00.000Z",
+   "location": {
+    "city": "Hyderabad",
+    "region": "",
+    "country": "in",
+    "remote": false
+   },
+   "typeOfEmployment": {
+    "label": "Full-time"
+   },
+   "experienceLevel": {
+    "label": "Entry Level"
+   },
+   "company": {
+    "name": "Orbit Systems"
+   }
+  }
+ ]
+}

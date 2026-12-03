@@ -1,0 +1,631 @@
+{
+  "_readme": "Add companies by their careers-board slug (the part of the URL after the ATS domain). remote_ok=true means the company hires remotely worldwide, so plain 'Remote' roles are kept. Broken slugs are listed in site/data/meta.json after each run.",
+  "ats": {
+    "greenhouse": [
+      {
+        "slug": "stripe",
+        "name": "Stripe"
+      },
+      {
+        "slug": "databricks",
+        "name": "Databricks"
+      },
+      {
+        "slug": "postman",
+        "name": "Postman"
+      },
+      {
+        "slug": "mongodb",
+        "name": "MongoDB"
+      },
+      {
+        "slug": "cloudflare",
+        "name": "Cloudflare"
+      },
+      {
+        "slug": "gitlab",
+        "name": "GitLab",
+        "remote_ok": true
+      },
+      {
+        "slug": "twilio",
+        "name": "Twilio"
+      },
+      {
+        "slug": "rubrik",
+        "name": "Rubrik"
+      },
+      {
+        "slug": "browserstack",
+        "name": "BrowserStack"
+      },
+      {
+        "slug": "druva",
+        "name": "Druva"
+      },
+      {
+        "slug": "confluent",
+        "name": "Confluent"
+      },
+      {
+        "slug": "elastic",
+        "name": "Elastic"
+      },
+      {
+        "slug": "datadog",
+        "name": "Datadog"
+      },
+      {
+        "slug": "okta",
+        "name": "Okta"
+      },
+      {
+        "slug": "groww",
+        "name": "Groww"
+      },
+      {
+        "slug": "inmobi",
+        "name": "InMobi"
+      },
+      {
+        "slug": "sprinklr",
+        "name": "Sprinklr"
+      },
+      {
+        "slug": "samsara",
+        "name": "Samsara"
+      },
+      {
+        "slug": "cohesity",
+        "name": "Cohesity"
+      },
+      {
+        "slug": "netskope",
+        "name": "Netskope"
+      },
+      {
+        "slug": "purestorage",
+        "name": "Pure Storage"
+      },
+      {
+        "slug": "newrelic",
+        "name": "New Relic"
+      },
+      {
+        "slug": "thoughtspot",
+        "name": "ThoughtSpot"
+      },
+      {
+        "slug": "zuora",
+        "name": "Zuora"
+      },
+      {
+        "slug": "hackerrank",
+        "name": "HackerRank"
+      },
+      {
+        "slug": "coinbase",
+        "name": "Coinbase"
+      },
+      {
+        "slug": "mindtickle",
+        "name": "Mindtickle"
+      },
+      {
+        "slug": "chargebee",
+        "name": "Chargebee"
+      },
+      {
+        "slug": "whatfix",
+        "name": "Whatfix"
+      },
+      {
+        "slug": "harness",
+        "name": "Harness"
+      },
+      {
+        "slug": "highradius",
+        "name": "HighRadius"
+      },
+      {
+        "slug": "agoda",
+        "name": "Agoda"
+      },
+      {
+        "slug": "gojek",
+        "name": "Gojek"
+      },
+      {
+        "slug": "unacademy",
+        "name": "Unacademy"
+      },
+      {
+        "slug": "cleartax",
+        "name": "ClearTax"
+      },
+      {
+        "slug": "observeai",
+        "name": "Observe.AI"
+      },
+      {
+        "slug": "acceldata",
+        "name": "Acceldata"
+      },
+      {
+        "slug": "mediaocean",
+        "name": "Mediaocean"
+      },
+      {
+        "slug": "toast",
+        "name": "Toast"
+      },
+      {
+        "slug": "airbnb",
+        "name": "Airbnb"
+      },
+      {
+        "slug": "dropbox",
+        "name": "Dropbox"
+      },
+      {
+        "slug": "discord",
+        "name": "Discord"
+      },
+      {
+        "slug": "figma",
+        "name": "Figma"
+      },
+      {
+        "slug": "vercel",
+        "name": "Vercel",
+        "remote_ok": true
+      },
+      {
+        "slug": "grafanalabs",
+        "name": "Grafana Labs",
+        "remote_ok": true
+      },
+      {
+        "slug": "automatticcareers",
+        "name": "Automattic",
+        "remote_ok": true
+      },
+      {
+        "slug": "canonical",
+        "name": "Canonical",
+        "remote_ok": true
+      },
+      {
+        "slug": "sentry",
+        "name": "Sentry"
+      },
+      {
+        "slug": "mozilla",
+        "name": "Mozilla"
+      },
+      {
+        "slug": "duolingo",
+        "name": "Duolingo"
+      },
+      {
+        "slug": "instacart",
+        "name": "Instacart"
+      },
+      {
+        "slug": "lyft",
+        "name": "Lyft"
+      },
+      {
+        "slug": "doordashusa",
+        "name": "DoorDash"
+      },
+      {
+        "slug": "robinhood",
+        "name": "Robinhood"
+      },
+      {
+        "slug": "brex",
+        "name": "Brex"
+      },
+      {
+        "slug": "plaid",
+        "name": "Plaid"
+      },
+      {
+        "slug": "chime",
+        "name": "Chime"
+      },
+      {
+        "slug": "affirm",
+        "name": "Affirm"
+      },
+      {
+        "slug": "scaleai",
+        "name": "Scale AI"
+      },
+      {
+        "slug": "anthropic",
+        "name": "Anthropic"
+      }
+    ],
+    "lever": [
+      {
+        "slug": "meesho",
+        "name": "Meesho"
+      },
+      {
+        "slug": "cred",
+        "name": "CRED"
+      },
+      {
+        "slug": "atlan",
+        "name": "Atlan"
+      },
+      {
+        "slug": "upstox",
+        "name": "Upstox"
+      },
+      {
+        "slug": "plivo",
+        "name": "Plivo"
+      },
+      {
+        "slug": "dreamsports",
+        "name": "Dream Sports"
+      },
+      {
+        "slug": "jupiter",
+        "name": "Jupiter"
+      },
+      {
+        "slug": "zeta",
+        "name": "Zeta"
+      },
+      {
+        "slug": "paytm",
+        "name": "Paytm"
+      },
+      {
+        "slug": "sharechat",
+        "name": "ShareChat"
+      },
+      {
+        "slug": "mpl",
+        "name": "MPL"
+      },
+      {
+        "slug": "games24x7",
+        "name": "Games24x7"
+      },
+      {
+        "slug": "khatabook",
+        "name": "Khatabook"
+      },
+      {
+        "slug": "acko",
+        "name": "ACKO"
+      },
+      {
+        "slug": "pocketfm",
+        "name": "Pocket FM"
+      },
+      {
+        "slug": "jar-app",
+        "name": "Jar"
+      },
+      {
+        "slug": "fampay",
+        "name": "FamPay"
+      },
+      {
+        "slug": "nykaa",
+        "name": "Nykaa"
+      },
+      {
+        "slug": "kreditbee",
+        "name": "KreditBee"
+      },
+      {
+        "slug": "swiggy",
+        "name": "Swiggy"
+      },
+      {
+        "slug": "spotify",
+        "name": "Spotify"
+      },
+      {
+        "slug": "palantir",
+        "name": "Palantir"
+      },
+      {
+        "slug": "mistral",
+        "name": "Mistral AI"
+      },
+      {
+        "slug": "smallcase",
+        "name": "smallcase"
+      },
+      {
+        "slug": "leadsquared",
+        "name": "LeadSquared"
+      },
+      {
+        "slug": "rapido",
+        "name": "Rapido"
+      },
+      {
+        "slug": "licious",
+        "name": "Licious"
+      },
+      {
+        "slug": "urbancompany",
+        "name": "Urban Company"
+      },
+      {
+        "slug": "ola",
+        "name": "Ola"
+      },
+      {
+        "slug": "vedantu",
+        "name": "Vedantu"
+      },
+      {
+        "slug": "cars24",
+        "name": "CARS24"
+      },
+      {
+        "slug": "spinny",
+        "name": "Spinny"
+      },
+      {
+        "slug": "dunzo",
+        "name": "Dunzo"
+      }
+    ],
+    "ashby": [
+      {
+        "slug": "openai",
+        "name": "OpenAI"
+      },
+      {
+        "slug": "deel",
+        "name": "Deel",
+        "remote_ok": true
+      },
+      {
+        "slug": "supabase",
+        "name": "Supabase",
+        "remote_ok": true
+      },
+      {
+        "slug": "posthog",
+        "name": "PostHog",
+        "remote_ok": true
+      },
+      {
+        "slug": "sarvam",
+        "name": "Sarvam AI"
+      },
+      {
+        "slug": "zepto",
+        "name": "Zepto"
+      },
+      {
+        "slug": "notion",
+        "name": "Notion"
+      },
+      {
+        "slug": "rippling",
+        "name": "Rippling"
+      },
+      {
+        "slug": "perplexity",
+        "name": "Perplexity"
+      },
+      {
+        "slug": "replit",
+        "name": "Replit"
+      },
+      {
+        "slug": "elevenlabs",
+        "name": "ElevenLabs"
+      },
+      {
+        "slug": "zapier",
+        "name": "Zapier",
+        "remote_ok": true
+      },
+      {
+        "slug": "linear",
+        "name": "Linear"
+      },
+      {
+        "slug": "ramp",
+        "name": "Ramp"
+      },
+      {
+        "slug": "cursor",
+        "name": "Cursor"
+      },
+      {
+        "slug": "cohere",
+        "name": "Cohere"
+      },
+      {
+        "slug": "lovable",
+        "name": "Lovable"
+      },
+      {
+        "slug": "groq",
+        "name": "Groq"
+      },
+      {
+        "slug": "krutrim",
+        "name": "Krutrim"
+      },
+      {
+        "slug": "composio",
+        "name": "Composio"
+      },
+      {
+        "slug": "airtable",
+        "name": "Airtable"
+      },
+      {
+        "slug": "hightouch",
+        "name": "Hightouch"
+      }
+    ],
+    "smartrecruiters": [
+      {
+        "slug": "Visa",
+        "name": "Visa"
+      },
+      {
+        "slug": "BoschGroup",
+        "name": "Bosch"
+      },
+      {
+        "slug": "ServiceNow",
+        "name": "ServiceNow"
+      },
+      {
+        "slug": "Freshworks",
+        "name": "Freshworks"
+      },
+      {
+        "slug": "Experian",
+        "name": "Experian"
+      },
+      {
+        "slug": "Equinix",
+        "name": "Equinix"
+      },
+      {
+        "slug": "NielsenIQ",
+        "name": "NielsenIQ"
+      },
+      {
+        "slug": "PublicisGroupe",
+        "name": "Publicis Groupe"
+      },
+      {
+        "slug": "WesternDigital",
+        "name": "Western Digital"
+      },
+      {
+        "slug": "Ubisoft2",
+        "name": "Ubisoft"
+      },
+      {
+        "slug": "SanofiFrance",
+        "name": "Sanofi"
+      },
+      {
+        "slug": "IKEA",
+        "name": "IKEA"
+      },
+      {
+        "slug": "Sodexo",
+        "name": "Sodexo"
+      },
+      {
+        "slug": "AbbVie",
+        "name": "AbbVie"
+      },
+      {
+        "slug": "McDonaldsCorporation",
+        "name": "McDonald's"
+      }
+    ],
+    "workable": [
+      {
+        "slug": "huggingface",
+        "name": "Hugging Face",
+        "remote_ok": true
+      },
+      {
+        "slug": "toptal",
+        "name": "Toptal",
+        "remote_ok": true
+      },
+      {
+        "slug": "remote-com",
+        "name": "Remote.com",
+        "remote_ok": true
+      }
+    ],
+    "recruitee": []
+  },
+  "feeds": {
+    "remotive": {
+      "enabled": true,
+      "limit": 400,
+      "run_at_utc_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    "adzuna": {
+      "enabled": true,
+      "run_at_utc_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "max_calls_per_run": 20,
+      "pages_per_query": 2,
+      "max_days_old": 14,
+      "queries": [
+        "internship",
+        "intern",
+        "fresher",
+        "graduate trainee",
+        "entry level software",
+        "junior developer",
+        "data analyst fresher",
+        "machine learning intern",
+        "management trainee",
+        "apprentice"
+      ],
+      "_note": "Runs once a day (first run after 00:00 UTC). 20 calls/day stays inside the free limits."
+    },
+    "jooble": {
+      "enabled": false,
+      "_note": "Free keys reportedly have a small lifetime request cap — enable only if you have a higher limit.",
+      "max_calls_per_run": 3,
+      "queries": [
+        "internship",
+        "fresher"
+      ]
+    },
+    "simplify": {
+      "enabled": true,
+      "run_at_utc_hours": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "urls": [
+        "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/.github/scripts/listings.json",
+        "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json"
+      ]
+    }
+  }
+}

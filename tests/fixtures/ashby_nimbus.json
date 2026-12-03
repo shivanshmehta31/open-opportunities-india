@@ -1,0 +1,64 @@
+{
+ "jobs": [
+  {
+   "id": "ab0",
+   "title": "AI Research Intern",
+   "location": "Remote",
+   "secondaryLocations": [],
+   "employmentType": "Intern",
+   "isRemote": true,
+   "isListed": true,
+   "publishedAt": "2026-11-28T08:00:00Z",
+   "jobUrl": "https://example.com/nimbus/0",
+   "descriptionPlain": "LLMs and evaluation, Python.",
+   "compensation": {
+    "compensationTierSummary": "\u20b940K \u2013 \u20b960K per month"
+   }
+  },
+  {
+   "id": "ab1",
+   "title": "Developer Advocate",
+   "location": "Remote (Worldwide)",
+   "secondaryLocations": [],
+   "employmentType": "FullTime",
+   "isRemote": true,
+   "isListed": true,
+   "publishedAt": "2026-11-29T08:00:00Z",
+   "jobUrl": "https://example.com/nimbus/1",
+   "descriptionPlain": "Community, content, TypeScript.",
+   "compensation": {
+    "compensationTierSummary": ""
+   }
+  },
+  {
+   "id": "ab2",
+   "title": "Support Engineer",
+   "location": "Remote - US",
+   "secondaryLocations": [],
+   "employmentType": "FullTime",
+   "isRemote": true,
+   "isListed": true,
+   "publishedAt": "2026-11-30T08:00:00Z",
+   "jobUrl": "https://example.com/nimbus/2",
+   "descriptionPlain": "Customer support.",
+   "compensation": {
+    "compensationTierSummary": ""
+   }
+  },
+  {
+   "id": "ab3",
+   "title": "Junior Data Engineer",
+   "location": "Chennai, India",
+   "secondaryLocations": [],
+   "employmentType": "FullTime",
+   "isRemote": false,
+   "isListed": true,
+   "publishedAt": "2026-11-28T08:00:00Z",
+   "jobUrl": "https://example.com/nimbus/3",
+   "descriptionPlain": "Spark, SQL, Python, GCP.",
+   "compensation": {
+    "compensationTierSummary": ""
+   }
+  }
+ ]
+}

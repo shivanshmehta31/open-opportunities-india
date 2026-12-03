@@ -1,0 +1,8 @@
+{
+ "boards/acme/": "gh_acme.json",
+ "postings/brightpay": "lever_brightpay.json",
+ "job-board/nimbus": "ashby_nimbus.json",
+ "companies/orbit/": "sr_orbit.json",
+ "remotive.com": "remotive.json",
+ "api.adzuna.com": "adzuna.json"
+}
