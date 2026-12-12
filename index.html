@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Opportunities India — internships &amp; fresher jobs</title>
+<meta name="description" content="Free, auto-updated internships and fresher jobs open to India, pulled straight from company career pages every few hours.">
+<meta name="theme-color" content="#f6c915">
+<meta property="og:title" content="Open Opportunities India">
+<meta property="og:description" content="Internships and fresher jobs open to India, updated every few hours from company career pages. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="Internships & fresher jobs" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a public utility — quick, plain, trustworthy, a little proud.
+   IDEA: the yellow station board at an Indian railway platform: what's arriving today.
+   PICTURE: the live list itself, under a yellow board strip of today's numbers.
+   COLOUR+TYPE: signboard yellow, near-black ink, signal red for "new"; Archivo throughout.
+   LAYOUT: board band full width, tabs, filters, single column of rows; stacks on phones. */
+:root{color-scheme:light dark;--bg:light-dark(#fafaf7,#121211);--card:light-dark(#fff,#1c1c1a);--ink:light-dark(#141414,#f1f0ea);--mute:light-dark(#5d5d58,#a6a59d);--line:light-dark(#e4e3dc,#2d2d2a);--sign:#f6c915;--signink:#141414;--red:#d7262e;--green:light-dark(#1d7a36,#5fcf7d);--chip:light-dark(#f0efe8,#262623)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+header.board{background:var(--sign);color:var(--signink);padding:22px 0 0;border-bottom:6px solid var(--signink)}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+h1 a{text-decoration:none}
+.tagline{margin:6px 0 0;font-size:15px;max-width:62ch}
+.upd{font-size:14px}
+.tally{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px}
+.tally button{all:unset;cursor:pointer;background:var(--signink);color:var(--sign);border-radius:6px;padding:10px 12px}
+.tally button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.tally b{display:block;font-size:clamp(22px,4vw,32px);line-height:1.1;font-variant-numeric:tabular-nums}
+.tally span{font-size:13px;color:#e9dca0}
+nav.tabs{display:flex;gap:2px;margin-top:16px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{flex:none;text-decoration:none;padding:11px 14px;border-radius:6px 6px 0 0;font-weight:700;font-size:15px}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+.demo{background:var(--red);color:#fff;font-size:14px;padding:8px 16px;text-align:center}
+.bar{z-index:5;background:var(--bg);padding:12px 0 8px;border-bottom:1px solid var(--line)}
+.search{display:flex;gap:8px}
+input[type=search],input[type=text],select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+input[type=search]{flex:1}
+:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none}
+.chip{flex:none;font:inherit;font-size:14px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:8px 0 4px}
+.count{font-size:14px;color:var(--mute);padding:12px 0 4px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.activef{display:flex;gap:6px;flex-wrap:wrap}
+.activef button{font:inherit;font-size:13px;border:0;background:var(--sign);color:var(--signink);border-radius:999px;padding:4px 10px;cursor:pointer}
+.linkbtn{font:inherit;font-size:14px;background:none;border:0;color:var(--ink);text-decoration:underline;cursor:pointer;padding:0;min-height:32px}
+ul.list{list-style:none;margin:0;padding:0}
+.job{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}
+.job h3{margin:0;font-size:18px;line-height:1.25}
+.job h3 button{all:unset;cursor:pointer}.job h3 button:hover{text-decoration:underline}.job h3 button:focus-visible{outline:3px solid var(--sign)}
+.co{font-weight:700}.meta{color:var(--mute);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;grid-column:1/-1}
+.tag{font-size:13px;background:var(--chip);border-radius:4px;padding:2px 8px;white-space:nowrap}
+.tag.lv{background:var(--sign);color:var(--signink);font-weight:700}
+.tag.new{background:var(--red);color:#fff;font-weight:700}
+.snip{grid-column:1/-1;font-size:14px;color:var(--mute);margin:6px 0 0}
+.acts{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.btn{font:inherit;font-size:14px;font-weight:700;border-radius:8px;padding:9px 14px;min-height:40px;text-align:center;text-decoration:none;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.dark{background:var(--ink);color:var(--bg);border:1.5px solid var(--ink)}
+.btn.line{background:none;border:1.5px solid var(--line);color:var(--ink)}
+.btn.yellow{background:var(--sign);color:var(--signink);border:1.5px solid var(--sign)}
+.save[aria-pressed=true]{border-color:var(--red);color:var(--red)}
+.empty{padding:40px 0;text-align:center;color:var(--mute)}
+.loadmore{display:block;margin:16px auto 32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0}
+.card h3{margin:0 0 4px;font-size:18px;line-height:1.3}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin:12px 0 30px}
+.cobtn{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.cobtn:hover{border-color:var(--ink)}.cobtn:focus-visible{outline:3px solid var(--sign)}
+.cobtn b{font-variant-numeric:tabular-nums;font-size:20px}
+h2{font-size:clamp(22px,3vw,28px);line-height:1.15;margin:28px 0 6px;text-wrap:balance}
+h4{margin:18px 0 6px;font-size:16px}
+section p{max-width:68ch}
+.lede{color:var(--mute);margin-top:0}
+pre.tpl{white-space:pre-wrap;font:14px/1.55 ui-monospace,Menlo,Consolas,monospace;background:var(--chip);border-radius:8px;padding:12px 14px;margin:8px 0;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0 30px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--green);font-weight:700}.bad{color:var(--red);font-weight:700}
+.bars{margin:8px 0 24px}
+.brow{display:grid;grid-template-columns:150px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.brow i{display:block;height:14px;background:var(--ink);border-radius:3px}
+.brow span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.tr-stat select{min-height:36px;padding:4px 8px;font-size:14px}
+dialog{border:0;border-radius:14px;padding:0;max-width:640px;width:calc(100% - 24px);background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,10,10,.55)}
+.dhead{background:var(--sign);color:var(--signink);padding:18px 20px 14px;position:relative}
+.dhead h3{margin:0;font-size:22px;line-height:1.2;padding-right:44px}
+.dclose{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:8px;border:0;background:var(--signink);color:var(--sign);font:700 20px/1 Archivo,sans-serif;cursor:pointer}
+.dbody{padding:16px 20px 20px}
+.dbody dl{display:grid;grid-template-columns:120px minmax(0,1fr);gap:6px 12px;margin:0 0 12px;font-size:15px}
+.dbody dt{color:var(--mute)}.dbody dd{margin:0}
+.dacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.warn{border-left:4px solid var(--red);padding:8px 12px;background:var(--chip);border-radius:0 8px 8px 0;font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:20px 0 40px;margin-top:30px}
+.hide{display:none!important}
+@media(min-width:701px){.bar{position:sticky;top:0}}
+@media(max-width:700px){.tally{grid-template-columns:repeat(2,minmax(0,1fr))}.more{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.brow{grid-template-columns:110px minmax(0,1fr) 44px}}
+@media(max-width:520px){.job{grid-template-columns:minmax(0,1fr)}.acts{flex-direction:row}.acts>*{flex:1}.dbody dl{grid-template-columns:84px minmax(0,1fr);font-size:14px}}
+@media(prefers-reduced-motion:no-preference){.job{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+</head>
+<body>
+<header class="board">
+  <div class="wrap">
+    <div class="brand"><h1><a href="#jobs" id="siteName">Open Opportunities India</a></h1><span class="upd" id="upd">Loading today's board…</span></div>
+    <p class="tagline" id="tagline">Free, auto-updated internships and fresher jobs open to India — straight from company career pages.</p>
+    <div class="tally">
+      <button data-quick="new"><b id="tNew">–</b><span>new in last 24 h</span></button>
+      <button data-quick="Internship"><b id="tIntern">–</b><span>internships</span></button>
+      <button data-quick="Entry level"><b id="tEntry">–</b><span>fresher / entry roles</span></button>
+      <button data-quick="companies"><b id="tCo">–</b><span>companies hiring</span></button>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#jobs">Jobs</a><a href="#companies">Companies</a><a href="#programs">Programs</a><a href="#tracker">My tracker</a><a href="#resources">Resources</a><a href="#alerts">Get alerts</a><a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+<div class="demo hide" id="demo">Demo data — fictional companies. The live site shows real listings.</div>
+
+<main class="wrap">
+  <!-- JOBS -->
+  <section id="v-jobs">
+    <div class="bar">
+      <div class="search">
+        <input type="search" id="q" placeholder="Search role, company, skill or city" aria-label="Search jobs">
+        <select id="sort" aria-label="Sort"><option value="new">Newest</option><option value="co">Company A–Z</option></select>
+      </div>
+      <div class="chips" id="levelChips" role="group" aria-label="Level"></div>
+      <div class="chips" id="cityChips" role="group" aria-label="Location"></div>
+      <div class="more">
+        <select id="cat" aria-label="Category"></select>
+        <select id="type" aria-label="Job type"></select>
+        <select id="age" aria-label="Posted">
+          <option value="0">Any date</option><option value="1">Last 24 hours</option>
+          <option value="7">Last 7 days</option><option value="30">Last 30 days</option>
+        </select>
+        <select id="src" aria-label="Source"></select>
+      </div>
+    </div>
+    <div class="count"><span><span id="count"></span> <span class="activef" id="activef"></span> <button class="linkbtn hide" id="allLv" data-k="level" data-v="all">Show all experience levels</button></span><span><button class="linkbtn" id="share">Copy link to this search</button> · <button class="linkbtn" data-reset>Reset</button></span></div>
+    <ul class="list" id="list"></ul>
+    <button class="btn line loadmore hide" id="loadmore">Show more</button>
+  </section>
+
+  <!-- COMPANIES -->
+  <section id="v-companies" class="hide">
+    <h2>Companies hiring right now</h2>
+    <p class="lede">Every company with at least one open role in India or open to India. Tap a company to see its roles.</p>
+    <input type="search" id="coq" placeholder="Find a company" aria-label="Find a company" style="width:100%;margin-top:8px">
+    <div class="two">
+      <div><h4>Roles by category</h4><div class="bars" id="catBars"></div></div>
+      <div><h4>Roles by city</h4><div class="bars" id="cityBars"></div></div>
+    </div>
+    <div class="grid" id="coGrid"></div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section id="v-programs" class="hide">
+    <h2>Programs, fellowships &amp; government schemes</h2>
+    <p class="lede">Recurring programmes worth knowing about. Dates and rules change every year — always confirm on the official site.</p>
+    <div class="chips" id="progChips"></div>
+    <div id="progs"></div>
+  </section>
+
+  <!-- TRACKER -->
+  <section id="v-tracker" class="hide">
+    <h2>My application tracker</h2>
+    <p class="lede">Roles you save appear here. Update the status as you go. Everything stays on this device — nothing is uploaded.</p>
+    <div class="count"><span id="trCount"></span><span><button class="linkbtn" id="trCsv">Download as CSV</button></span></div>
+    <div class="scroll"><table class="stack" id="trTable"></table></div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="v-resources" class="hide">
+    <h2>Application toolkit</h2>
+    <p class="lede">Short, honest templates you can copy and adapt. Replace everything in CAPITALS.</p>
+
+    <div class="card"><h3>Avoid fake internships</h3>
+      <div class="warn">Never pay to apply, to "reserve a seat" or for "training before joining". Real employers don't charge candidates.</div>
+      <ul>
+        <li>Check the offer comes from the company's own email domain, not Gmail or Yahoo.</li>
+        <li>Search the company name with "scam" or "reviews" before sharing documents.</li>
+        <li>Don't share Aadhaar, PAN or bank details until you have a written offer you've verified.</li>
+        <li>Be wary of offers made without any interview, or with pay that sounds too good.</li>
+        <li>Every role on this site links to the employer's own careers page — apply there.</li>
+      </ul>
+    </div>
+
+    <div class="card"><h3>Resume checklist for freshers</h3>
+      <ul>
+        <li>One page. Name, phone, email, LinkedIn, GitHub/portfolio at the top.</li>
+        <li>Order: Education → Skills → Projects → Experience/Internships → Achievements.</li>
+        <li>For each project: what you built, the tech, and one number (users, accuracy, speed-up).</li>
+        <li>Skills you can be interviewed on — not every tool you have touched.</li>
+        <li>Plain layout, no photos, tables or columns, so applicant-tracking systems can read it.</li>
+        <li>Save as PDF named FirstName-LastName-Resume.pdf. Tailor the top three bullet points to each role.</li>
+      </ul>
+    </div>
+
+    <div class="card"><h3>Cold email to an engineer or recruiter</h3>
+<pre class="tpl" id="t1">Subject: B.Tech CSE student — interested in the ROLE at COMPANY
+
+Hi NAME,
+
+I'm YOUR NAME, a YEAR-year B.Tech student at COLLEGE. I saw the ROLE opening at COMPANY and I'm keen to apply.
+
+Recently I built PROJECT (LINK) — it DOES WHAT, using TECH, and IMPACT WITH A NUMBER. I think this is close to the work your team does on TEAM/PRODUCT.
+
+I've applied through the careers page (job ID: ID). If you're open to it, could you refer me or tell me who the right person is? My resume is attached.
+
+Thanks for your time,
+YOUR NAME
+PHONE · LINKEDIN · GITHUB</pre>
+      <button class="btn line" data-copy="t1">Copy template</button>
+    </div>
+
+    <div class="card"><h3>Research internship email to a professor</h3>
+<pre class="tpl" id="t2">Subject: Summer research internship — interest in TOPIC
+
+Dear Prof. SURNAME,
+
+I'm YOUR NAME, a YEAR-year B.Tech (BRANCH) student at COLLEGE with a CGPA of CGPA. I read your paper "PAPER TITLE" and was interested in HOW IT APPROACHES SPECIFIC IDEA.
+
+I have worked on RELATED PROJECT, where I USED METHOD/TOOL to ACHIEVE RESULT. I'd be glad to contribute to similar work in your group during MONTHS YEAR, remotely or on campus.
+
+My CV and transcript are attached. Thank you for considering my request.
+
+Regards,
+YOUR NAME
+EMAIL · PHONE · GITHUB/SCHOLAR LINK</pre>
+      <button class="btn line" data-copy="t2">Copy template</button>
+    </div>
+
+    <div class="card"><h3>NOC request letter to your college</h3>
+<pre class="tpl" id="t3">To
+The Head of Department,
+Department of BRANCH,
+COLLEGE NAME
+
+Subject: Request for No Objection Certificate for internship
+
+Respected Sir/Madam,
+
+I, YOUR NAME (Roll No. ROLL NUMBER), a student of YEAR year, BRANCH, have been selected for an internship as ROLE at COMPANY, CITY, from START DATE to END DATE (mode: ONSITE/REMOTE).
+
+I request you to kindly issue a No Objection Certificate so that I can complete the joining formalities. I will make sure my academic attendance and assessments are managed as per college rules. A copy of the offer letter is attached.
+
+Thanking you,
+YOUR NAME
+Roll No. · Section · Phone · Date</pre>
+      <button class="btn line" data-copy="t3">Copy template</button>
+    </div>
+
+    <div class="card"><h3>Follow-up after applying or interviewing</h3>
+<pre class="tpl" id="t4">Subject: Following up — ROLE application (YOUR NAME)
+
+Hi NAME,
+
+I applied for the ROLE position on DATE (and spoke with TEAM on DATE). I'm still very interested in the role and wanted to check whether there is any update on next steps.
+
+Happy to share anything else you need.
+
+Thanks,
+YOUR NAME</pre>
+      <button class="btn line" data-copy="t4">Copy template</button>
+    </div>
+  </section>
+
+  <!-- ALERTS -->
+  <section id="v-alerts" class="hide">
+    <h2>Get new roles without checking every day</h2>
+    <p class="lede">The site refreshes about every 6 hours. Pick whichever channel suits you.</p>
+    <div class="card hide" id="chanCard"><h3>Join the channel</h3><p>A short digest of new internships and fresher roles every morning.</p><div class="dacts" id="chanBtns"></div></div>
+    <div class="card"><h3>Add it to your phone's home screen</h3>
+      <p>Open this site in Chrome (Android) or Safari (iPhone) → menu → <b>Add to Home screen</b>. It opens like an app, and your tracker stays saved.</p></div>
+    <div class="card"><h3>RSS feeds</h3>
+      <p>Paste a feed link into any RSS reader (Feedly, Inoreader) or a Telegram RSS bot to get each new role as it's added.</p>
+      <table><tbody id="feedRows"></tbody></table>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="v-about" class="hide">
+    <h2>About this portal</h2>
+    <p>Open Opportunities India collects internships and early-career jobs that are located in India or open to remote candidates in India. It is free, has no sign-up and shows no ads.</p>
+    <h4>How it works</h4>
+    <p>Every few hours an automated job reads the public job feeds that companies publish through their hiring systems (Greenhouse, Lever, Ashby, SmartRecruiters, Workable), plus Remotive, Adzuna and SimplifyJobs. It keeps roles in India or open to India, tags each one by level, category and skills, removes duplicates, and drops roles as soon as the employer closes them.</p>
+    <p class="meta">Listings from Adzuna are shown as "Jobs by Adzuna"; Remotive listings link back to Remotive. Tags are applied automatically and can be wrong — always read the full job description on the employer's site.</p>
+    <h4>Suggest a company or programme</h4>
+    <p>If a company you want isn't here, send us its careers page link and we'll add it if it uses a supported hiring system.</p>
+    <p><a class="btn yellow" id="suggest" href="#" target="_blank" rel="noopener">Suggest a company</a></p>
+    <h4>Feed status</h4>
+    <div id="health"></div>
+    <h4>Disclaimer</h4>
+    <p class="meta">Not affiliated with any employer listed. Information is collected automatically from public sources and may be out of date or incorrect. Verify eligibility, dates and terms on the official page before applying. The portal never asks for payment or personal documents.</p>
+  </section>
+</main>
+
+<dialog id="dlg" aria-labelledby="dTitle">
+  <div class="dhead"><h3 id="dTitle"></h3><div id="dCo"></div><button class="dclose" id="dClose" aria-label="Close">×</button></div>
+  <div class="dbody" id="dBody"></div>
+</dialog>
+
+<footer><div class="wrap" id="foot">Free and open source · Not affiliated with any employer. Verify details on the official page before applying.</div></footer>
+
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<style>@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute)}.stack td:empty{display:none}}</style>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '#';
+const fmt = n => Number(n || 0).toLocaleString('en-IN');
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} }
+};
+const VIEWS = ['jobs', 'companies', 'programs', 'tracker', 'resources', 'alerts', 'about'];
+const LEVELS = [['early','Interns + freshers'],['Internship','Internships'],['Entry level','Fresher / entry'],['all','All levels']];
+const CITIES = [['Remote',/remote|anywhere|worldwide/i],['Bengaluru',/bengaluru|bangalore/i],['Delhi NCR',/delhi|ncr|gurgaon|gurugram|noida|ghaziabad|faridabad/i],['Hyderabad',/hyderabad|secunderabad/i],['Mumbai',/mumbai/i],['Pune',/pune/i],['Chennai',/chennai/i],['Kolkata',/kolkata/i],['Ahmedabad',/ahmedabad|gandhinagar/i],['Kochi',/kochi|cochin|trivandrum|thiruvananthapuram/i]];
+const STATUSES = ['Saved', 'Applied', 'Online test', 'Interview', 'Offer', 'Rejected'];
+const FEEDS = [['feed.xml','Internships + fresher roles'],['feed-internships.xml','Internships only'],['feed-freshers.xml','Fresher / entry-level only'],['feed-data-ai.xml','Data & AI (early career)'],['feed-remote.xml','Remote, open to India']];
+const PAGE = 40;
+const DEFAULTS = {q:'', level:'early', city:'', cat:'', type:'', age:'0', src:'', sort:'new', company:'', fresh:''};
+let JOBS = [], BYID = {}, PROGS = [], META = {}, SITE = {}, shown = PAGE, progGroup = '';
+let tracker = store.get('ooi-tracker', {});           // id -> {status, date, job}
+const st = Object.assign({}, DEFAULTS, store.get('ooi-filters', {}), {company:'', fresh:''});
+
+function ago(d) {
+  if (!d) return '';
+  const days = Math.floor((Date.now() - new Date(d + 'T00:00:00Z')) / 864e5);
+  return days <= 0 ? 'today' : days === 1 ? 'yesterday' : days < 30 ? days + ' days ago' : new Date(d).toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'});
+}
+const via = j => j.source === 'Adzuna' ? 'Jobs by Adzuna' : 'via ' + j.source;
+const isSaved = id => !!tracker[id];
+
+function card(j) {
+  const s = isSaved(j.id);
+  return `<li class="job">
+    <div><h3><button data-open="${esc(j.id)}">${esc(j.title)}</button></h3>
+      <div><span class="co">${esc(j.company)}</span> <span class="meta">· ${esc(j.location || 'India')}</span></div>
+      <div class="meta">${esc(ago(j.posted || j.first_seen))} · ${esc(via(j))}${j.salary ? ' · ' + esc(j.salary) : ''}</div></div>
+    <div class="acts"><a class="btn dark" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply</a>
+      <button class="btn line save" data-save="${esc(j.id)}" aria-pressed="${s}">${s ? 'Saved' : 'Save'}</button></div>
+    <div class="tags">${j.is_new ? '<span class="tag new">New</span>' : ''}<span class="tag lv">${esc(j.level)}</span>${j.type !== 'Internship' ? `<span class="tag">${esc(j.type)}</span>` : ''}<span class="tag">${esc(j.category)}</span>${(j.skills || []).map(k => `<span class="tag">${esc(k)}</span>`).join('')}</div>
+    ${j.snippet ? `<p class="snip">${esc(j.snippet)}</p>` : ''}
+  </li>`;
+}
+
+/* ---------- jobs view ---------- */
+function filtered() {
+  const q = st.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const city = CITIES.find(c => c[0] === st.city);
+  const cutoff = +st.age ? new Date(Date.now() - st.age * 864e5).toISOString().slice(0, 10) : '';
+  let out = JOBS.filter(j => {
+    if (st.level === 'early' && !(j.level === 'Internship' || j.level === 'Entry level')) return false;
+    if (st.level !== 'early' && st.level !== 'all' && j.level !== st.level) return false;
+    if (st.company && j.company !== st.company) return false;
+    if (st.fresh && !j.is_new) return false;
+    if (city && !city[1].test(j.location)) return false;
+    if (st.cat && j.category !== st.cat) return false;
+    if (st.type && j.type !== st.type) return false;
+    if (st.src && j.source !== st.src) return false;
+    if (cutoff && (j.posted || j.first_seen) < cutoff) return false;
+    if (q.length) { const h = (j.title + ' ' + j.company + ' ' + j.location + ' ' + (j.skills || []).join(' ') + ' ' + j.category).toLowerCase(); if (!q.every(w => h.includes(w))) return false; }
+    return true;
+  });
+  if (st.sort === 'co') out = out.slice().sort((a, b) => a.company.localeCompare(b.company) || a.title.localeCompare(b.title));
+  return out;
+}
+function opts(sel, label, values, cur) {
+  sel.innerHTML = `<option value="">${esc(label)}</option>` + values.map(v => `<option${v === cur ? ' selected' : ''}>${esc(v)}</option>`).join('');
+}
+function chips(el, items, cur, key) {
+  el.innerHTML = items.map(([v, l]) => `<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${v === cur}">${esc(l)}</button>`).join('');
+}
+function render() {
+  const { company, fresh, ...keep } = st; store.set('ooi-filters', keep);
+  chips($('#levelChips'), LEVELS, st.level, 'level');
+  chips($('#cityChips'), [['', 'All India'], ...CITIES.map(c => [c[0], c[0]])], st.city, 'city');
+  $('#activef').innerHTML = (st.company ? `<button data-clear="company">${esc(st.company)} ×</button>` : '') + (st.fresh ? `<button data-clear="fresh">New today ×</button>` : '');
+  const rows = filtered();
+  $('#count').textContent = `${fmt(rows.length)} of ${fmt(JOBS.length)} roles`;
+  $('#allLv').classList.toggle('hide', st.level === 'all' || rows.length > 300);
+  $('#list').innerHTML = rows.length ? rows.slice(0, shown).map(card).join('')
+    : `<li class="empty">No roles match these filters.<br><button class="linkbtn" data-reset>Clear filters</button></li>`;
+  $('#loadmore').classList.toggle('hide', rows.length <= shown);
+  $('#loadmore').textContent = `Show ${Math.min(PAGE, rows.length - shown)} more`;
+}
+function syncInputs() { $('#q').value = st.q; $('#sort').value = st.sort; $('#age').value = st.age; $('#cat').value = st.cat; $('#type').value = st.type; $('#src').value = st.src; }
+function resetAll() { Object.assign(st, DEFAULTS); syncInputs(); shown = PAGE; render(); }
+
+/* ---------- job detail ---------- */
+function openJob(id) {
+  const j = BYID[id] || (tracker[id] && tracker[id].job);
+  if (!j) return;
+  $('#dTitle').textContent = j.title;
+  $('#dCo').textContent = j.company;
+  const rows = [['Location', j.location || 'India'], ['Level', j.level], ['Type', j.type], ['Category', j.category],
+    ['Posted', ago(j.posted || j.first_seen)], ['Pay', j.salary], ['Skills', (j.skills || []).join(', ')], ['Source', via(j)]].filter(r => r[1]);
+  const s = isSaved(j.id);
+  $('#dBody').innerHTML = `<dl>${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+    ${j.snippet ? `<p>${esc(j.snippet)}</p>` : ''}
+    ${BYID[id] ? '' : '<p class="warn">This role is no longer listed — the employer may have closed it.</p>'}
+    <p class="meta">Read the full description and apply on the employer's page. Never pay to apply.</p>
+    <div class="dacts"><a class="btn dark" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener">Apply on company site</a>
+    <button class="btn line save" data-save="${esc(j.id)}" aria-pressed="${s}">${s ? 'Saved' : 'Save'}</button>
+    <button class="btn line" id="dShare">Copy link</button>
+    <button class="btn line" data-company="${esc(j.company)}">More from ${esc(j.company)}</button></div>`;
+  $('#dShare').onclick = () => copy(location.origin + location.pathname + '?job=' + encodeURIComponent(j.id) + '#jobs', $('#dShare'), 'Link copied');
+  const d = $('#dlg'); if (!d.open) { try { d.showModal(); } catch { d.setAttribute('open', ''); } }
+}
+async function copy(text, btn, done) {
+  const old = btn.textContent;
+  try { await navigator.clipboard.writeText(text); btn.textContent = done; }
+  catch { btn.textContent = 'Copy failed — select and copy manually'; }
+  setTimeout(() => btn.textContent = old, 2200);
+}
+
+/* ---------- tracker ---------- */
+function toggleSave(id) {
+  if (tracker[id]) delete tracker[id];
+  else if (BYID[id]) tracker[id] = { status: 'Saved', date: new Date().toISOString().slice(0, 10), job: BYID[id] };
+  store.set('ooi-tracker', tracker);
+  document.querySelectorAll(`[data-save="${CSS.escape(id)}"]`).forEach(b => { b.setAttribute('aria-pressed', isSaved(id)); b.textContent = isSaved(id) ? 'Saved' : 'Save'; });
+  if (location.hash === '#tracker') renderTracker();
+}
+function renderTracker() {
+  const items = Object.entries(tracker).sort((a, b) => b[1].date.localeCompare(a[1].date));
+  const by = {}; items.forEach(([, t]) => by[t.status] = (by[t.status] || 0) + 1);
+  $('#trCount').textContent = items.length ? `${items.length} tracked · ` + STATUSES.filter(s => by[s]).map(s => `${by[s]} ${s.toLowerCase()}`).join(' · ') : '';
+  $('#trCsv').classList.toggle('hide', !items.length);
+  $('#trTable').innerHTML = items.length ? `<thead><tr><th>Role</th><th>Company</th><th>Status</th><th>Since</th><th></th></tr></thead><tbody>${
+    items.map(([id, t]) => `<tr><td><button class="linkbtn" data-open="${esc(id)}">${esc(t.job.title)}</button>${BYID[id] ? '' : ' <span class="bad">(closed)</span>'}</td><td>${esc(t.job.company)}</td>
+      <td class="tr-stat"><select data-status="${esc(id)}" aria-label="Status">${STATUSES.map(s => `<option${s === t.status ? ' selected' : ''}>${s}</option>`).join('')}</select></td>
+      <td>${esc(t.date)}</td><td><button class="linkbtn" data-save="${esc(id)}">Remove</button></td></tr>`).join('')}</tbody>`
+    : '<tbody><tr><td class="empty">Nothing saved yet. Tap Save on any role and it will appear here.</td></tr></tbody>';
+}
+function trackerCsv() {
+  const q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+  const lines = [['Role', 'Company', 'Location', 'Status', 'Since', 'Link'].map(q).join(',')]
+    .concat(Object.values(tracker).map(t => [t.job.title, t.job.company, t.job.location, t.status, t.date, t.job.url].map(q).join(',')));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type: 'text/csv'}));
+  a.download = 'my-applications.csv'; document.body.appendChild(a); a.click(); a.remove();
+}
+
+/* ---------- companies ---------- */
+function bars(el, counts, limit = 8) {
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, limit);
+  const max = Math.max(1, ...top.map(t => t[1]));
+  el.innerHTML = top.map(([k, v]) => `<div class="brow"><span>${esc(k)}</span><i style="width:${(v / max * 100).toFixed(1)}%"></i><span>${fmt(v)}</span></div>`).join('') || '<p class="meta">No data yet.</p>';
+}
+function renderCompanies() {
+  const q = ($('#coq').value || '').trim().toLowerCase();
+  const co = {};
+  JOBS.forEach(j => { const c = co[j.company] ||= {n: 0, early: 0}; c.n++; if (j.level === 'Internship' || j.level === 'Entry level') c.early++; });
+  const list = Object.entries(co).filter(([n]) => !q || n.toLowerCase().includes(q)).sort((a, b) => b[1].early - a[1].early || b[1].n - a[1].n);
+  $('#coGrid').innerHTML = list.map(([n, c]) => `<button class="cobtn" data-company="${esc(n)}"><span><span class="co">${esc(n)}</span><br><span class="meta">${fmt(c.early)} early-career</span></span><b>${fmt(c.n)}</b></button>`).join('') || '<p class="empty">No company matches.</p>';
+  const cat = {}, city = {};
+  JOBS.forEach(j => { cat[j.category] = (cat[j.category] || 0) + 1; const c = CITIES.find(x => x[1].test(j.location)); const k = c ? c[0] : 'Other'; city[k] = (city[k] || 0) + 1; });
+  bars($('#catBars'), cat); bars($('#cityBars'), city);
+}
+
+/* ---------- programs, alerts, about ---------- */
+function renderPrograms() {
+  const groups = [...new Set(PROGS.map(p => p.group))];
+  chips($('#progChips'), [['', 'All'], ...groups.map(g => [g, g])], progGroup, 'prog');
+  $('#progs').innerHTML = groups.filter(g => !progGroup || g === progGroup).map(g => `<h2>${esc(g)}</h2>` + PROGS.filter(p => p.group === g).map(p => `
+    <div class="card"><h3><a href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">${esc(p.name)}</a></h3>
+    <div class="meta">${esc(p.org)} · ${esc(p.window)} · ${esc(p.paid)}</div><div>${esc(p.who)}</div></div>`).join('')).join('');
+}
+function renderStatic() {
+  const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+  $('#feedRows').innerHTML = FEEDS.map(([f, l], i) => `<tr><td>${esc(l)}</td><td style="text-align:right"><button class="btn line" data-feed="${esc(base + f)}">Copy feed link</button></td></tr>`).join('');
+  const chans = [['telegram_url', 'Join on Telegram'], ['whatsapp_url', 'Join on WhatsApp']].filter(([k]) => /^https?:/.test(SITE[k] || ''));
+  $('#chanCard').classList.toggle('hide', !chans.length);
+  $('#chanBtns').innerHTML = chans.map(([k, l]) => `<a class="btn yellow" href="${esc(SITE[k])}" target="_blank" rel="noopener">${esc(l)}</a>`).join('');
+  if (SITE.repo_url) $('#suggest').href = SITE.repo_url + '/issues/new?template=add-company-or-program.yml';
+  else $('#suggest').classList.add('hide');
+  if (SITE.name) { $('#siteName').textContent = SITE.name; }
+  if (SITE.tagline) $('#tagline').textContent = SITE.tagline;
+  $('#foot').innerHTML = `Free and open source${SITE.repo_url ? ` · <a href="${esc(SITE.repo_url)}" target="_blank" rel="noopener">Source code</a>` : ''}${SITE.maintainer ? ` · Maintained by ${SITE.maintainer_url ? `<a href="${esc(SITE.maintainer_url)}" target="_blank" rel="noopener">${esc(SITE.maintainer)}</a>` : esc(SITE.maintainer)}` : ''} · <a href="feed.xml">RSS</a> · Not affiliated with any employer. Verify details on the official page before applying.`;
+  const h = Object.entries(META.health || {});
+  const ok = h.filter(r => r[1].ok).length, bad = h.filter(r => !r[1].ok && !r[1].skipped);
+  $('#health').innerHTML = `<p>${ok} of ${h.length} feeds answered on the last run${META.generated_at ? ' (' + esc(new Date(META.generated_at).toLocaleString('en-IN', {day:'numeric', month:'short', hour:'numeric', minute:'2-digit'})) + ')' : ''}.</p>
+    <details><summary>Show every feed</summary><div class="scroll"><table><thead><tr><th>Feed</th><th>Status</th><th class="n">Roles</th></tr></thead><tbody>${
+    h.map(([o, r]) => `<tr><td>${esc(o)}</td><td class="${r.ok ? 'ok' : 'bad'}">${r.ok ? 'OK' : r.skipped ? 'Skipped' : 'Failed'}</td><td class="n">${r.ok ? esc(r.count) : ''}</td></tr>`).join('')}</tbody></table></div></details>`;
+}
+
+/* ---------- routing ---------- */
+function route() {
+  const v = (location.hash || '#jobs').slice(1);
+  const view = VIEWS.includes(v) ? v : 'jobs';
+  VIEWS.forEach(s => $('#v-' + s).classList.toggle('hide', s !== view));
+  document.querySelectorAll('nav.tabs a').forEach(a => {
+    if (a.getAttribute('href') === '#' + view) { a.setAttribute('aria-current', 'page'); a.scrollIntoView({block: 'nearest', inline: 'nearest'}); } else a.removeAttribute('aria-current');
+  });
+  if (view === 'tracker') renderTracker();
+  if (view === 'companies' && JOBS.length) renderCompanies();
+}
+function goJobs() { shown = PAGE; syncInputs(); render(); if (location.hash !== '#jobs') location.hash = '#jobs'; else route(); scrollTo({top: 0}); }
+
+/* ---------- events ---------- */
+try { const p = new URLSearchParams(location.search); for (const k of Object.keys(DEFAULTS)) if (p.has(k)) st[k] = p.get(k); } catch {}
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('button,a'); if (!t) return;
+  const d = t.dataset;
+  if (d.k === 'prog') { progGroup = d.v; renderPrograms(); return; }
+  if (d.k) { st[d.k] = d.v; shown = PAGE; render(); return; }
+  if (d.open) { openJob(d.open); return; }
+  if (d.save) { toggleSave(d.save); return; }
+  if (d.reset !== undefined) { resetAll(); return; }
+  if (d.clear) { st[d.clear] = ''; shown = PAGE; render(); return; }
+  if (d.company) { Object.assign(st, DEFAULTS, {company: d.company, level: 'all'}); $('#dlg').open && $('#dlg').close(); goJobs(); return; }
+  if (d.quick) {
+    if (d.quick === 'companies') { location.hash = '#companies'; return; }
+    Object.assign(st, DEFAULTS, d.quick === 'new' ? {fresh: '1', level: 'all'} : {level: d.quick}); goJobs(); return;
+  }
+  if (d.copy) { copy($('#' + d.copy).textContent, t, 'Copied'); return; }
+  if (d.feed) { copy(d.feed, t, 'Copied'); return; }
+});
+document.addEventListener('change', e => {
+  const s = e.target.dataset.status;
+  if (s && tracker[s]) { tracker[s].status = e.target.value; tracker[s].date = new Date().toISOString().slice(0, 10); store.set('ooi-tracker', tracker); renderTracker(); }
+});
+$('#dClose').addEventListener('click', () => $('#dlg').close());
+$('#dlg').addEventListener('click', e => { if (e.target === $('#dlg')) $('#dlg').close(); });
+$('#loadmore').addEventListener('click', () => { shown += PAGE; render(); });
+$('#trCsv').addEventListener('click', trackerCsv);
+let t1; $('#q').addEventListener('input', e => { clearTimeout(t1); t1 = setTimeout(() => { st.q = e.target.value; shown = PAGE; render(); }, 150); });
+let t2; $('#coq').addEventListener('input', () => { clearTimeout(t2); t2 = setTimeout(renderCompanies, 120); });
+for (const id of ['sort', 'cat', 'type', 'age', 'src']) $('#' + id).addEventListener('change', e => { st[id] = e.target.value; shown = PAGE; render(); });
+$('#share').addEventListener('click', () => {
+  const p = new URLSearchParams(); for (const [k, v] of Object.entries(st)) if (v && v !== DEFAULTS[k]) p.set(k, v);
+  copy(location.origin + location.pathname + (p.toString() ? '?' + p : '') + '#jobs', $('#share'), 'Link copied');
+});
+addEventListener('hashchange', route);
+
+async function load() {
+  const get = u => fetch(u, {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(u); return r.json(); });
+  try {
+    [JOBS, PROGS, META] = await Promise.all(['data/jobs.json', 'data/programs.json', 'data/meta.json'].map(get));
+    SITE = await get('data/site.json').catch(() => ({}));
+  } catch (err) {
+    $('#upd').textContent = 'Could not load listings. Try again in a minute.';
+    $('#list').innerHTML = '<li class="empty">The listings did not load. Please refresh.</li>';
+    return;
+  }
+  JOBS.forEach(j => BYID[j.id] = j);
+  for (const id in tracker) if (BYID[id]) tracker[id].job = BYID[id];   // keep saved copies fresh
+  store.set('ooi-tracker', tracker);
+  const n = l => JOBS.filter(x => x.level === l).length;
+  $('#tNew').textContent = fmt(JOBS.filter(x => x.is_new).length);
+  $('#tIntern').textContent = fmt(n('Internship'));
+  $('#tEntry').textContent = fmt(n('Entry level'));
+  $('#tCo').textContent = fmt(new Set(JOBS.map(x => x.company)).size);
+  if (META.generated_at) $('#upd').textContent = 'Updated ' + new Date(META.generated_at).toLocaleString('en-IN', {day:'numeric', month:'short', hour:'numeric', minute:'2-digit'});
+  $('#demo').classList.toggle('hide', !META.demo);
+  const uniq = f => [...new Set(JOBS.map(x => x[f]))].filter(Boolean).sort();
+  opts($('#cat'), 'All categories', uniq('category'), st.cat);
+  opts($('#type'), 'All job types', uniq('type'), st.type);
+  opts($('#src'), 'All sources', uniq('source'), st.src);
+  syncInputs(); render(); renderPrograms(); renderStatic(); route();
+  try { const id = new URLSearchParams(location.search).get('job'); if (id) openJob(id); } catch {}
+}
+route(); renderTracker(); load();
+}
+</script>
+</body>
+</html>
