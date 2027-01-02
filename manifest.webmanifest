@@ -1,0 +1,10 @@
+{
+  "name": "Open Opportunities India",
+  "short_name": "Opportunities",
+  "description": "Internships and fresher jobs open to India, updated every few hours.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafaf7",
+  "theme_color": "#f6c915",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

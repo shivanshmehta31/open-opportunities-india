@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shivanshmehta31.github.io/open-opportunities-india/sitemap.xml

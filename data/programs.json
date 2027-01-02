@@ -1,0 +1,146 @@
+[
+ {
+  "name": "PM Internship Scheme",
+  "org": "Ministry of Corporate Affairs",
+  "group": "Government",
+  "url": "https://pminternship.mca.gov.in/",
+  "window": "Rounds announced on the portal",
+  "who": "Young Indians not in full-time study or work (see portal for age and income rules)",
+  "paid": "Monthly stipend"
+ },
+ {
+  "name": "AICTE Internship Portal",
+  "org": "AICTE",
+  "group": "Government",
+  "url": "https://internship.aicte-india.org/",
+  "window": "Rolling",
+  "who": "Students of AICTE-approved institutions",
+  "paid": "Varies"
+ },
+ {
+  "name": "National Career Service",
+  "org": "Ministry of Labour & Employment",
+  "group": "Government",
+  "url": "https://www.ncs.gov.in/",
+  "window": "Rolling",
+  "who": "All job seekers",
+  "paid": "Varies"
+ },
+ {
+  "name": "ISRO Internships & Projects",
+  "org": "ISRO",
+  "group": "Government",
+  "url": "https://www.isro.gov.in/",
+  "window": "Announced by individual centres",
+  "who": "UG/PG students in engineering and science",
+  "paid": "Usually unpaid"
+ },
+ {
+  "name": "DRDO Internships",
+  "org": "DRDO",
+  "group": "Government",
+  "url": "https://www.drdo.gov.in/",
+  "window": "Through individual labs",
+  "who": "Engineering and science students",
+  "paid": "Usually unpaid"
+ },
+ {
+  "name": "RBI Summer Placement",
+  "org": "Reserve Bank of India",
+  "group": "Government",
+  "url": "https://opportunities.rbi.org.in/",
+  "window": "Annual — check notices",
+  "who": "PG students in management, economics, law, banking and related fields",
+  "paid": "Stipend"
+ },
+ {
+  "name": "NITI Aayog Internship",
+  "org": "NITI Aayog",
+  "group": "Government",
+  "url": "https://www.niti.gov.in/internship",
+  "window": "Monthly application window — see site",
+  "who": "UG/PG students and researchers",
+  "paid": "Unpaid"
+ },
+ {
+  "name": "Summer Research Fellowship (IASc-INSA-NASI)",
+  "org": "Indian Academy of Sciences",
+  "group": "Research",
+  "url": "https://www.ias.ac.in/",
+  "window": "Annual — check site",
+  "who": "UG/PG science and engineering students",
+  "paid": "Fellowship + travel"
+ },
+ {
+  "name": "Google Summer of Code",
+  "org": "Google",
+  "group": "Open source",
+  "url": "https://summerofcode.withgoogle.com/",
+  "window": "Contributor applications usually in spring",
+  "who": "Students and open-source beginners, 18+",
+  "paid": "Stipend"
+ },
+ {
+  "name": "LFX Mentorship",
+  "org": "Linux Foundation",
+  "group": "Open source",
+  "url": "https://mentorship.lfx.linuxfoundation.org/",
+  "window": "Several terms a year",
+  "who": "Anyone; many projects welcome students",
+  "paid": "Stipend"
+ },
+ {
+  "name": "Outreachy",
+  "org": "Software Freedom Conservancy",
+  "group": "Open source",
+  "url": "https://www.outreachy.org/",
+  "window": "Two cohorts a year",
+  "who": "People under-represented in tech (see eligibility)",
+  "paid": "Stipend"
+ },
+ {
+  "name": "Code for GovTech (C4GT)",
+  "org": "C4GT",
+  "group": "Open source",
+  "url": "https://www.codeforgovtech.in/",
+  "window": "Annual mentoring programme",
+  "who": "Students and early-career developers",
+  "paid": "Stipend"
+ },
+ {
+  "name": "MLH Fellowship",
+  "org": "Major League Hacking",
+  "group": "Open source",
+  "url": "https://fellowship.mlh.io/",
+  "window": "Several batches a year",
+  "who": "Students and recent graduates",
+  "paid": "Stipend for some tracks"
+ },
+ {
+  "name": "Unstop — competitions & hiring challenges",
+  "org": "Unstop",
+  "group": "Search elsewhere",
+  "url": "https://unstop.com/internships",
+  "window": "Rolling",
+  "who": "Students and freshers",
+  "paid": "Varies"
+ },
+ {
+  "name": "Internshala",
+  "org": "Internshala",
+  "group": "Search elsewhere",
+  "url": "https://internshala.com/internships/",
+  "window": "Rolling",
+  "who": "Students",
+  "paid": "Varies"
+ },
+ {
+  "name": "LinkedIn internships in India",
+  "org": "LinkedIn",
+  "group": "Search elsewhere",
+  "url": "https://www.linkedin.com/jobs/search/?keywords=intern&location=India",
+  "window": "Rolling",
+  "who": "Everyone",
+  "paid": "Varies"
+ }
+]

@@ -1,0 +1,395 @@
+{
+ "generated_at": "2027-01-02T06:26:13+00:00",
+ "total": 1766,
+ "new_today": 7,
+ "companies": 52,
+ "programs": 16,
+ "by_level": {
+  "Experienced": 1321,
+  "Not specified": 360,
+  "Entry level": 71,
+  "Internship": 14
+ },
+ "by_category": {
+  "Software Engineering": 578,
+  "Other": 542,
+  "Business & Ops": 372,
+  "Data & AI": 160,
+  "Product": 66,
+  "Design": 37,
+  "Research": 11
+ },
+ "by_source": {
+  "Greenhouse": 745,
+  "SmartRecruiters": 611,
+  "Lever": 276,
+  "Ashby": 134
+ },
+ "by_type": {
+  "Full-time": 1738,
+  "Internship": 14,
+  "Contract": 8,
+  "Part-time": 6
+ },
+ "sources_ok": 82,
+ "sources_failed": [
+  "ashby:airtable",
+  "ashby:deel"
+ ],
+ "health": {
+  "adzuna": {
+   "ok": false,
+   "skipped": true,
+   "error": "skipped: not scheduled this hour"
+  },
+  "ashby:airtable": {
+   "ok": false,
+   "skipped": false,
+   "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/airtable?includeCompensation=true"
+  },
+  "ashby:cohere": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:composio": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:deel": {
+   "ok": false,
+   "skipped": false,
+   "error": "HTTP 404 for https://api.ashbyhq.com/posting-api/job-board/deel?includeCompensation=true"
+  },
+  "ashby:elevenlabs": {
+   "ok": true,
+   "count": 6
+  },
+  "ashby:hightouch": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:linear": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:lovable": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:notion": {
+   "ok": true,
+   "count": 1
+  },
+  "ashby:openai": {
+   "ok": true,
+   "count": 11
+  },
+  "ashby:perplexity": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:posthog": {
+   "ok": true,
+   "count": 4
+  },
+  "ashby:ramp": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:replit": {
+   "ok": true,
+   "count": 0
+  },
+  "ashby:sarvam": {
+   "ok": true,
+   "count": 48
+  },
+  "ashby:supabase": {
+   "ok": true,
+   "count": 63
+  },
+  "ashby:zapier": {
+   "ok": true,
+   "count": 1
+  },
+  "greenhouse:affirm": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:agoda": {
+   "ok": true,
+   "count": 3
+  },
+  "greenhouse:airbnb": {
+   "ok": true,
+   "count": 2
+  },
+  "greenhouse:anthropic": {
+   "ok": true,
+   "count": 8
+  },
+  "greenhouse:brex": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:canonical": {
+   "ok": true,
+   "count": 146
+  },
+  "greenhouse:chime": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:cloudflare": {
+   "ok": true,
+   "count": 25
+  },
+  "greenhouse:coinbase": {
+   "ok": true,
+   "count": 5
+  },
+  "greenhouse:databricks": {
+   "ok": true,
+   "count": 47
+  },
+  "greenhouse:datadog": {
+   "ok": true,
+   "count": 6
+  },
+  "greenhouse:discord": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:doordashusa": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:dropbox": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:druva": {
+   "ok": true,
+   "count": 9
+  },
+  "greenhouse:duolingo": {
+   "ok": true,
+   "count": 1
+  },
+  "greenhouse:elastic": {
+   "ok": true,
+   "count": 34
+  },
+  "greenhouse:figma": {
+   "ok": true,
+   "count": 2
+  },
+  "greenhouse:gitlab": {
+   "ok": true,
+   "count": 46
+  },
+  "greenhouse:grafanalabs": {
+   "ok": true,
+   "count": 8
+  },
+  "greenhouse:groww": {
+   "ok": true,
+   "count": 9
+  },
+  "greenhouse:hackerrank": {
+   "ok": true,
+   "count": 16
+  },
+  "greenhouse:highradius": {
+   "ok": true,
+   "count": 28
+  },
+  "greenhouse:inmobi": {
+   "ok": true,
+   "count": 34
+  },
+  "greenhouse:instacart": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:lyft": {
+   "ok": true,
+   "count": 1
+  },
+  "greenhouse:mongodb": {
+   "ok": true,
+   "count": 83
+  },
+  "greenhouse:mozilla": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:netskope": {
+   "ok": true,
+   "count": 13
+  },
+  "greenhouse:newrelic": {
+   "ok": true,
+   "count": 5
+  },
+  "greenhouse:observeai": {
+   "ok": true,
+   "count": 3
+  },
+  "greenhouse:okta": {
+   "ok": true,
+   "count": 86
+  },
+  "greenhouse:purestorage": {
+   "ok": true,
+   "count": 60
+  },
+  "greenhouse:robinhood": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:rubrik": {
+   "ok": true,
+   "count": 39
+  },
+  "greenhouse:samsara": {
+   "ok": true,
+   "count": 5
+  },
+  "greenhouse:scaleai": {
+   "ok": true,
+   "count": 0
+  },
+  "greenhouse:stripe": {
+   "ok": true,
+   "count": 44
+  },
+  "greenhouse:toast": {
+   "ok": true,
+   "count": 9
+  },
+  "greenhouse:twilio": {
+   "ok": true,
+   "count": 10
+  },
+  "greenhouse:vercel": {
+   "ok": true,
+   "count": 6
+  },
+  "greenhouse:zuora": {
+   "ok": true,
+   "count": 8
+  },
+  "lever:cred": {
+   "ok": true,
+   "count": 9
+  },
+  "lever:fampay": {
+   "ok": true,
+   "count": 9
+  },
+  "lever:meesho": {
+   "ok": true,
+   "count": 61
+  },
+  "lever:palantir": {
+   "ok": true,
+   "count": 0
+  },
+  "lever:paytm": {
+   "ok": true,
+   "count": 173
+  },
+  "lever:pocketfm": {
+   "ok": true,
+   "count": 1
+  },
+  "lever:spotify": {
+   "ok": true,
+   "count": 0
+  },
+  "lever:zeta": {
+   "ok": true,
+   "count": 25
+  },
+  "remotive": {
+   "ok": false,
+   "skipped": true,
+   "error": "skipped: not scheduled this hour"
+  },
+  "simplify": {
+   "ok": false,
+   "skipped": true,
+   "error": "skipped: not scheduled this hour"
+  },
+  "smartrecruiters:AbbVie": {
+   "ok": true,
+   "count": 38
+  },
+  "smartrecruiters:BoschGroup": {
+   "ok": true,
+   "count": 500
+  },
+  "smartrecruiters:Equinix": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:Experian": {
+   "ok": true,
+   "count": 39
+  },
+  "smartrecruiters:Freshworks": {
+   "ok": true,
+   "count": 26
+  },
+  "smartrecruiters:IKEA": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:McDonaldsCorporation": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:NielsenIQ": {
+   "ok": true,
+   "count": 83
+  },
+  "smartrecruiters:PublicisGroupe": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:SanofiFrance": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:ServiceNow": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:Sodexo": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:Ubisoft2": {
+   "ok": true,
+   "count": 6
+  },
+  "smartrecruiters:Visa": {
+   "ok": true,
+   "count": 0
+  },
+  "smartrecruiters:WesternDigital": {
+   "ok": true,
+   "count": 7
+  },
+  "workable:huggingface": {
+   "ok": true,
+   "count": 0
+  },
+  "workable:toptal": {
+   "ok": true,
+   "count": 0
+  }
+ },
+ "demo": false
+}
